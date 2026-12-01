@@ -1,5 +1,3 @@
-Here is the code review with all formatting removed:
-
 1. Naming conventions
 
 Uninformative Parameter Names: The parameter double a in deposit(double a) and withdraw(double a) is a single-letter variable that does not describe its purpose. It should be named amount.
